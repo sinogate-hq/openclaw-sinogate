@@ -1,6 +1,6 @@
 {
   "name": "@sinogate/openclaw-sinogate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official SinoGate multimodal provider plugin for OpenClaw — DeepSeek V4.1, Qwen4, GLM-5.4, Kimi, MiniMax, Seedream 5.5 image generation, and Seedance 2.0 / Wan 3.0 video generation through one API key.",
   "keywords": [
     "openclaw",
