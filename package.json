@@ -20,10 +20,10 @@
   "homepage": "https://sinogate.ai/docs/use-cases/openclaw",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sinogate-admin/openclaw-sinogate.git"
+    "url": "https://github.com/sinogate-hq/openclaw-sinogate.git"
   },
   "bugs": {
-    "url": "https://github.com/sinogate-admin/openclaw-sinogate/issues"
+    "url": "https://github.com/sinogate-hq/openclaw-sinogate/issues"
   },
   "license": "MIT",
   "author": "SinoGate <support@sinogate.ai>",
